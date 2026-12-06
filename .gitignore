@@ -1,0 +1,13 @@
+# Model weights
+models/*.pth
+
+# Input images and generated pipeline outputs
+data/input/*
+data/output/*
+!data/input/.gitkeep
+!data/output/.gitkeep
+
+# Python / environment noise
+__pycache__/
+*.py[cod]
+.venv/
