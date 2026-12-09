@@ -1,19 +1,1 @@
-# Model weights
-models/*.pth
-
-# Input images and generated pipeline outputs
-data/input/*
-data/inputs/*
-data/output/*
-!data/input/.gitkeep
-!data/output/.gitkeep
-
-# Python / environment noise
-__pycache__/
-*.py[cod]
 reimg-env/
-.venv/
-*.egg-info/
-dist/
-build/
-.ipynb_checkpoints/
